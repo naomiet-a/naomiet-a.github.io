@@ -33,11 +33,10 @@ h1, h2, h3 {
 /* ==== Header & Navigation End ==== */
 
 /* ==== Hero & Portrait Start ==== */
-.portrait-backdrop {
-  width: 260px;
-  height: 260px;
-  border-radius: 50%;
-  border: 10px solid #606c38;
+.portrait-img {
+  max-width: 250px;
+  border-radius: 12px;
+  border: 4px solid #606c38;
 }
 
 .portrait-img {
