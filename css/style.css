@@ -19,14 +19,14 @@ h1, h2, h3 {
 }
 
 .nav-link {
-  color: #3f3f42;
+  color: #2f2f32;
   font-size: 16px;
   font-weight: bold;
 }
 
 .nav-link:hover,
 .nav-link.active {
-  color: #3f3f42;
+  color: #101010;
   font-weight: bold;
   text-decoration: underline;
 }
