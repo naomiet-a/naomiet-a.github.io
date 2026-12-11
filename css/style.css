@@ -54,7 +54,7 @@ h1, h2, h3 {
 }
 
 .hero-heading {
-  font-size: 40px;
+  font-size: 30px;
   line-height: 1.2;
   color: #606c38;
 }
@@ -67,34 +67,6 @@ h1, h2, h3 {
 /* ==== Hero & Portrait End ==== */
 
 /* ==== Buttons & Cards Start ==== */
-.btn-pill-dark {
-  background-color: #3f3f42;
-  color: #ffffff;
-  font-weight: bold;
-  padding: 10px 24px;
-  border-radius: 50px;
-  text-decoration: none;
-}
-
-.btn-pill-dark:hover {
-  background-color: #272729;
-  color: #ffffff;
-}
-
-.btn-pill-green {
-  background-color: #31572c;
-  color: #ffffff;
-  font-weight: bold;
-  padding: 10px 22px;
-  border-radius: 50px;
-  text-decoration: none;
-}
-
-.btn-pill-green:hover {
-  background-color: #253823;
-  color: #ffffff;
-}
-
 .content-box {
   background-color: #ffffff;
   border: 1px solid #e4dccf;
