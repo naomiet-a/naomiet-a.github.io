@@ -34,12 +34,12 @@ h1, h2, h3 {
 
 /* ==== Hero & Portrait Start ==== */
 .portrait-img {
-  max-width: 250px;
-  border-radius: 10px;
-  border: 4px solid #606c38;
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #606c38;
 }
-
-
 
 .stat-number {
   font-size: 22px;
