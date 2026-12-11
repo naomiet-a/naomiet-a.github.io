@@ -1,7 +1,9 @@
+/* ==== Base & Typography Start ==== */
 body {
   background-color: #faf4eb;
-  color: #151515;
+  color: #000000;
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
   line-height: 1.65;
 }
 
@@ -9,7 +11,9 @@ h1, h2, h3 {
   color: #31572c;
   font-weight: bold;
 }
+/* ==== Base & Typography End ==== */
 
+/* ==== Header & Navigation Start ==== */
 .site-header {
   background-color: #90a955;
 }
@@ -17,7 +21,7 @@ h1, h2, h3 {
 .nav-link {
   color: #3f3f42;
   font-size: 16px;
-  font-weight: 800;
+  font-weight: bold;
 }
 
 .nav-link:hover,
@@ -26,15 +30,14 @@ h1, h2, h3 {
   font-weight: bold;
   text-decoration: underline;
 }
+/* ==== Header & Navigation End ==== */
 
+/* ==== Hero & Portrait Start ==== */
 .portrait-backdrop {
   width: 260px;
   height: 260px;
   border-radius: 50%;
   border: 10px solid #606c38;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .portrait-img {
@@ -51,7 +54,7 @@ h1, h2, h3 {
 }
 
 .stat-label {
-  font-size: 13px;
+  font-size: 14px;
   color: #5c5c60;
 }
 
@@ -66,7 +69,9 @@ h1, h2, h3 {
   color: #4a4a4e;
   max-width: 540px;
 }
+/* ==== Hero & Portrait End ==== */
 
+/* ==== Buttons & Cards Start ==== */
 .btn-pill-dark {
   background-color: #3f3f42;
   color: #ffffff;
@@ -157,7 +162,9 @@ h1, h2, h3 {
   padding: 6px 12px;
   border-radius: 50px;
 }
+/* ==== Buttons & Cards End ==== */
 
+/* ==== Footer Start ==== */
 .site-footer {
   border-top: 1px solid #e4dccf;
   padding-top: 18px;
@@ -165,3 +172,4 @@ h1, h2, h3 {
   color: #5c5c60;
   font-size: 16px;
 }
+/* ==== Footer End ==== */
